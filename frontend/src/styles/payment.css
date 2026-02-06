@@ -1,0 +1,39 @@
+.payment-page {
+  display: flex;
+  max-width: 900px;
+  margin: 40px auto;
+  gap: 20px;
+}
+
+.payment-left,
+.payment-right {
+  background: white;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.payment-left {
+  flex: 2;
+}
+
+.payment-right {
+  flex: 1;
+}
+
+.payment-option {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 15px;
+}
+
+.pay-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background: #ff9f00;
+  font-weight: bold;
+}
+
+.pay-btn.cod {
+  background: #ffd814;
+}
